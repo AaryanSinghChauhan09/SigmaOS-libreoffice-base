@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-libreoffice-base"
+version = "0.1.0"
+category = "libreoffice"
+description = "LibreOffice Base database frontend integration for SigmaOS"
