@@ -3,3 +3,9 @@ name = "SigmaOS-libreoffice-base"
 version = "0.1.0"
 category = "libreoffice"
 description = "LibreOffice Base database frontend integration for SigmaOS"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-office"
+date = "2026-12-07"
+note = "Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-office (working implementation); repo archived (reversible via unarchive)."
