@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libreoffice-base-maintenance
-description: Maintain SigmaOS-libreoffice-base (system): LibreOffice Base database frontend integration for SigmaOS
+description: "Maintain SigmaOS-libreoffice-base (system): LibreOffice Base database frontend integration for SigmaOS"
 ---
 
 # SigmaOS-libreoffice-base Maintenance & Parity Skill
